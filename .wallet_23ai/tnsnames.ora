@@ -1,0 +1,8 @@
+bgu6gj5xt49l2fmw_high = (description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=1522)(host=adb.eu-frankfurt-1.oraclecloud.com))(connect_data=(service_name=g79ce8fb7d75861_bgu6gj5xt49l2fmw_high.adb.oraclecloud.com))(security=(ssl_server_dn_match=yes)))
+
+bgu6gj5xt49l2fmw_low = (description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=1522)(host=adb.eu-frankfurt-1.oraclecloud.com))(connect_data=(service_name=g79ce8fb7d75861_bgu6gj5xt49l2fmw_low.adb.oraclecloud.com))(security=(ssl_server_dn_match=yes)))
+
+bgu6gj5xt49l2fmw_medium = (description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=1522)(host=adb.eu-frankfurt-1.oraclecloud.com))(connect_data=(service_name=g79ce8fb7d75861_bgu6gj5xt49l2fmw_medium.adb.oraclecloud.com))(security=(ssl_server_dn_match=yes)))
+
+
+
